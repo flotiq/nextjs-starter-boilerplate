@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Dependabot updates: eslint 10.13.0, next 16.4.3, eslint-config-next 16.4.3, postcss 8.5.31 #26360
+- Dependabot updates: eslint 10.13.0, next 16.5.1, eslint-config-next 16.5.1 (security release), postcss 8.5.31 #26360
 
 ## v1.1.0
 
