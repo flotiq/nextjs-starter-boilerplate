@@ -14,7 +14,7 @@
   "dependencies": {
     "@flotiq/flotiq-api-sdk": "^1.1.2",
     "@svgr/webpack": "^8.1.0",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@typescript-eslint/parser": "^8.71.2",
     "@zeit/next-source-maps": "^0.0.3",
     "dotenv": "^18.0.10",
